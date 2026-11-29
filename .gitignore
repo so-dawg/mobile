@@ -1,0 +1,59 @@
+# Root .gitignore for this Dart/Flutter coursework repo.
+# Patterns are recursive so they apply to every nested project/week folder.
+
+# --- OS / Finder / filesystem junk ---
+.DS_Store
+**/.DS_Store
+Thumbs.db
+**/Thumbs.db
+desktop.ini
+**/desktop.ini
+*~
+**/.~lock.*#
+
+# --- Editor / IDE (shared VS Code settings are intentionally kept) ---
+**/.idea/
+**/*.iml
+**/*.ipr
+**/*.iws
+**/.history/
+**/.atom/
+**/.swiftpm/
+**/*.swp
+**/*.swo
+
+# --- Dart / Flutter generated files ---
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/build/
+**/coverage/
+**/doc/api/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.fluttersdkversion
+**/.widget_preview/
+app.*.symbols
+app.*.map.json
+
+# --- Platform-specific generated files ---
+**/ios/Flutter/.last_build_id
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/**/xcuserdata/
+**/macos/Pods/
+**/macos/**/xcuserdata/
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/*.keystore
+**/*.jks
+**/ephemeral/
+
+# --- Logs / temp files ---
+*.log
+*.tmp
+*.temp
